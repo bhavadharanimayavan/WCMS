@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WCMS - Premium Investment Solutions</title>
+  <meta name="description" content="WCMS Investment Solutions connects successful business owners with qualified investors.">
+  
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@400;500;700;800&display=swap" rel="stylesheet">
+  
+  <!-- CSS -->
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/animations.css">
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav class="navbar">
+    <div class="container">
+      <div class="nav-brand">wcms<span>.</span></div>
+      <button class="mobile-menu-btn" aria-label="Toggle Menu">☰</button>
+      <div class="nav-links">
+        <a href="#home">Home</a>
+        <a href="#about">About Us</a>
+        <a href="#verticals">Our Verticals</a>
+        <a href="#events">Events</a>
+        <a href="#" onclick="openContactModal('Contact Us'); return false;">Contact Us</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <header id="home" class="hero">
+    <div class="container hover-glow">
+      <div class="hero-content reveal-left">
+        <h1>Transforming <span>Capital</span><br> into Sustainable <span>Growth.</span></h1>
+        <p>Connecting qualified investment resources with successful and promising business owners. Strategic solutions tailored for mutually beneficial partnerships.</p>
+        <div style="margin-top: 2rem; display: flex; gap: 1rem; flex-wrap: wrap;">
+          <a href="#" class="btn btn-primary" onclick="openContactModal('Partner With Us'); return false;">Partner With Us</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- What We Do / Vision -->
+  <section id="about" class="section">
+    <div class="container">
+      <div class="section-header reveal">
+        <h2>Who We Are</h2>
+        <p>Beyond traditional banking channels, we integrate seamlessly with your existing ecosystem to create a cohesive support structure.</p>
+      </div>
+
+      <div class="grid-3">
+        <div class="glass-card reveal stagger-1">
+          <div class="icon">👁️</div>
+          <h3>Our Vision</h3>
+          <p>To empower Indian enterprises to scale, innovate, and lead—contributing meaningfully to India’s emergence as a global economic powerhouse.</p>
+        </div>
+        <div class="glass-card reveal stagger-2">
+          <div class="icon">🎯</div>
+          <h3>Our Mission</h3>
+          <p>To provide customized capital solutions precisely aligned with the unique growth aspirations of India’s most promising business models.</p>
+        </div>
+        <div class="glass-card reveal stagger-3">
+          <div class="icon">🤝</div>
+          <h3>Our Approach</h3>
+          <p>We recognize that every business is distinct. We deliver bespoke financial solutions going beyond traditional funding channels.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Our Verticals -->
+  <section id="verticals" class="section" style="background: rgba(17, 34, 64, 0.4);">
+    <div class="container">
+      <div class="section-header reveal">
+        <h2>Our Services</h2>
+        <p>Custom strategies designed for your specific business goals focused on scalability.</p>
+      </div>
+
+      <div class="grid-3">
+        <div class="glass-card reveal stagger-1">
+          <div class="icon">📈</div>
+          <h3>Tailored Strategies</h3>
+          <p>Solutions designed to meet specific capital needs, prioritizing long-term growth and sustainability.</p>
+        </div>
+        <div class="glass-card reveal stagger-2">
+          <div class="icon">⚖️</div>
+          <h3>Unbiased Guidance</h3>
+          <p>Objective, conflict-free advice to help you make well-informed financial decisions with absolute clarity.</p>
+        </div>
+        <div class="glass-card reveal stagger-3">
+          <div class="icon">🌐</div>
+          <h3>International Bridging</h3>
+          <p>Connect your business to global funding sources and structured international debt providers.</p>
+        </div>
+        <div class="glass-card reveal stagger-4">
+          <div class="icon">📉</div>
+          <h3>Risk Minimization</h3>
+          <p>Identify and proactively minimize potential financial risks in a volatile investment landscape.</p>
+        </div>
+        <div class="glass-card reveal stagger-5">
+          <div class="icon">📋</div>
+          <h3>Financial Models</h3>
+          <p>Expert assistance in building optimized financial models for growth-stage entities.</p>
+        </div>
+        <div class="glass-card reveal stagger-6">
+          <div class="icon">💼</div>
+          <h3>Seamless Collaboration</h3>
+          <p>Working closely with your CAs, bankers, and legal teams to ensure a smooth, coordinated approach.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- The Network -->
+  <section class="section">
+    <div class="container">
+      <div class="grid-2">
+        <div class="reveal-left">
+          <h2>Backed by a Powerful<br> <span>Resource Base</span></h2>
+          <p style="color: var(--color-text-muted); margin-top: 1rem;">Our expansive network ensures you always have the right backing and resources available across multiple domains.</p>
+        </div>
+        <div class="reveal-right">
+          <ul style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; color: var(--color-white); font-weight: 500;">
+            <li style="padding: 1rem; background: var(--glass-bg); border-radius: var(--radius-sm);">✓ Private Equity (PE)</li>
+            <li style="padding: 1rem; background: var(--glass-bg); border-radius: var(--radius-sm);">✓ Venture Capital (VC)</li>
+            <li style="padding: 1rem; background: var(--glass-bg); border-radius: var(--radius-sm);">✓ Angel Investors & AIFs</li>
+            <li style="padding: 1rem; background: var(--glass-bg); border-radius: var(--radius-sm);">✓ Corporate Investors / FDI</li>
+            <li style="padding: 1rem; background: var(--glass-bg); border-radius: var(--radius-sm);">✓ SME IPO & NBFCs</li>
+            <li style="padding: 1rem; background: var(--glass-bg); border-radius: var(--radius-sm);">✓ Mergers & Acquisitions</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Events Section -->
+  <section id="events" class="section">
+    <div class="container">
+      <div class="section-header reveal">
+        <h2>Upcoming Events & Seminars</h2>
+        <p>Join our exclusive networking sessions, webinars, and investor meetups strategically designed to foster growth and connections.</p>
+      </div>
+
+      <div class="grid-2">
+        <div class="glass-card reveal stagger-1">
+          <div class="icon">📅</div>
+          <h3>Global Funding Summit 2026</h3>
+          <p>Our flagship event connecting India's most promising enterprises with international venture capitalists and structured debt providers.</p>
+          <div style="margin-top: 1.5rem; display: flex; justify-content: space-between; align-items: center; border-top: 1px solid rgba(255,255,255,0.1); padding-top: 1rem;">
+            <span style="color: var(--color-text-muted); font-size: 0.9em;">Coming Soon • Mumbai, India</span>
+            <a href="#" class="btn btn-outline" style="padding: 0.4rem 0.8rem; font-size: 0.85rem;" onclick="openModal('Reserve Seat - Global Funding Summit'); return false;">Reserve Seat</a>
+          </div>
+        </div>
+        <div class="glass-card reveal stagger-2">
+          <div class="icon">🎙️</div>
+          <h3>Fintech Growth Webinar Series</h3>
+          <p>An ongoing series exploring strategic capital allocation, risk minimization, and optimizing financial models for explosive growth.</p>
+          <div style="margin-top: 1.5rem; display: flex; justify-content: space-between; align-items: center; border-top: 1px solid rgba(255,255,255,0.1); padding-top: 1rem;">
+            <span style="color: var(--color-text-muted); font-size: 0.9em;">Monthly • Virtual Session</span>
+            <a href="#" class="btn btn-outline" style="padding: 0.4rem 0.8rem; font-size: 0.85rem;" onclick="openModal('Register - Fintech Growth Webinar'); return false;">Register Now</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer id="contact" class="footer">
+    <div class="container grid-3 reveal">
+      <div>
+        <div class="nav-brand" style="margin-bottom: 1rem;">wcms<span>.</span></div>
+        <p style="color: var(--color-text-muted); font-size: 0.95rem;">More than a fintech aggregator — we are your trusted growth partner. Connecting Indian businesses with pre-qualified global funding solutions, enabling you to scale smartly and sustainably.</p>
+      </div>
+      <div>
+        <h4>Company Links</h4>
+        <ul>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#verticals">Our Services</a></li>
+          <li><a href="#events">Events</a></li>
+          <li><a href="#contact">Contact Us</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Get in Touch</h4>
+        <ul style="color: var(--color-text-muted); font-size: 0.95rem;">
+          <li style="margin-bottom: 0.8rem;">📍 No 8/1, 3rd Cross Street, Unique Sterling Apartment, Ground Floor, Sterling Road, Chennai-600034</li>
+          <li style="margin-bottom: 0.8rem;">✉️ support@wcms.in | founder@wcms.in</li>
+          <li>📞 +91-7358783368 | +91- 9840766610</li>
+        </ul>
+      </div>
+    </div>
+    <div class="container">
+      <div class="footer-bottom">
+        &copy; 2026 WCMS Investment Solutions Pvt. Ltd. All Rights Reserved.
+      </div>
+    </div>
+  </footer>
+
+  <!-- Modal Template -->
+  <div id="eventModal" style="display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.8); z-index: 2000; justify-content: center; align-items: center; backdrop-filter: blur(5px);">
+    <div class="glass-card" style="width: 90%; max-width: 450px; position: relative;">
+      <button onclick="document.getElementById('eventModal').style.display='none'" style="position: absolute; right: 20px; top: 20px; background: none; border: none; color: white; font-size: 1.5rem; cursor: pointer; padding: 0.5rem; line-height: 1;">&times;</button>
+      <h3 id="modalTitle" style="margin-bottom: 1.5rem; font-size: 1.3rem;">Register for Event</h3>
+      <form>
+        <div style="margin-bottom: 1rem;">
+          <input type="text" placeholder="Full Name" required style="width: 100%; padding: 0.8rem; border-radius: var(--radius-sm); border: 1px solid var(--glass-border); background: rgba(255,255,255,0.05); color: var(--color-white); outline: none;">
+        </div>
+        <div style="margin-bottom: 1rem;">
+          <input type="email" placeholder="Email Address" required style="width: 100%; padding: 0.8rem; border-radius: var(--radius-sm); border: 1px solid var(--glass-border); background: rgba(255,255,255,0.05); color: var(--color-white); outline: none;">
+        </div>
+        <div style="margin-bottom: 1.5rem;">
+          <input type="tel" placeholder="Phone Number" required style="width: 100%; padding: 0.8rem; border-radius: var(--radius-sm); border: 1px solid var(--glass-border); background: rgba(255,255,255,0.05); color: var(--color-white); outline: none;">
+        </div>
+        <button type="submit" class="btn btn-primary" style="width: 100%;">Confirm</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Contact/Partner Modal Template -->
+  <div id="contactModal" style="display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.8); z-index: 2000; justify-content: center; align-items: center; backdrop-filter: blur(5px);">
+    <div class="glass-card" style="width: 90%; max-width: 500px; position: relative;">
+      <button onclick="document.getElementById('contactModal').style.display='none'" style="position: absolute; right: 20px; top: 20px; background: none; border: none; color: white; font-size: 1.5rem; cursor: pointer; padding: 0.5rem; line-height: 1;">&times;</button>
+      <h3 id="contactModalTitle" style="margin-bottom: 1.5rem; font-size: 1.5rem;">Contact Us</h3>
+      <form>
+        <div style="margin-bottom: 1rem;">
+          <input type="text" placeholder="Full Name" required style="width: 100%; padding: 0.8rem; border-radius: var(--radius-sm); border: 1px solid var(--glass-border); background: rgba(255,255,255,0.05); color: var(--color-white); outline: none;">
+        </div>
+        <div style="margin-bottom: 1rem;">
+          <input type="email" placeholder="Email Address" required style="width: 100%; padding: 0.8rem; border-radius: var(--radius-sm); border: 1px solid var(--glass-border); background: rgba(255,255,255,0.05); color: var(--color-white); outline: none;">
+        </div>
+        <div style="margin-bottom: 1rem;">
+          <input type="text" placeholder="Company Name" required style="width: 100%; padding: 0.8rem; border-radius: var(--radius-sm); border: 1px solid var(--glass-border); background: rgba(255,255,255,0.05); color: var(--color-white); outline: none;">
+        </div>
+        <div style="margin-bottom: 1.5rem;">
+          <textarea placeholder="Message" rows="3" required style="width: 100%; padding: 0.8rem; border-radius: var(--radius-sm); border: 1px solid var(--glass-border); background: rgba(255,255,255,0.05); color: var(--color-white); outline: none; resize: vertical;"></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary" style="width: 100%;">Submit</button>
+      </form>
+    </div>
+  </div>
+
+  <script>
+    function openModal(title) {
+      document.getElementById('modalTitle').innerText = title;
+      document.getElementById('eventModal').style.display = 'flex';
+    }
+    
+    function openContactModal(title) {
+      document.getElementById('contactModalTitle').innerText = title;
+      document.getElementById('contactModal').style.display = 'flex';
+    }
+
+    // Close modals if clicked outside inner card
+    document.getElementById('eventModal').addEventListener('click', function(e) {
+      if (e.target === this) {
+        this.style.display = 'none';
+      }
+    });
+
+    document.getElementById('contactModal').addEventListener('click', function(e) {
+      if (e.target === this) {
+        this.style.display = 'none';
+      }
+    });
+  </script>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
